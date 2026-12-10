@@ -9,11 +9,11 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-neuromancers
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  authors:
+    - name:
+        given: Ada
+        family: Lovelace
+      orcid: 0009-0004-0624-3203
   #     affiliations:
   #       - Your Institution
   #     email: you@example.org
@@ -21,8 +21,8 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
+  keywords:
+    - Neural circuits
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
