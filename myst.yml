@@ -11,8 +11,8 @@ project:
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   authors:
     - name:
-        given: Ada
-        family: Lovelace
+        given: Sagar
+        family: Santwani
       orcid: 0009-0004-0624-3203
   #     affiliations:
   #       - Your Institution
